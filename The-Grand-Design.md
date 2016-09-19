@@ -14,12 +14,12 @@ Each filesystem defines the following:
 
 Cardinal Current Design:
 
-====Kernel Responsibilities====
+===Kernel Responsibilities===
 Following microkernel design principles, the kernel has few responsibilities, the kernel
 handles thread switching, maintains a list of processes, provides IPC, performs 
 allocation of virtual and physical memory and handles forking, interrupts and faults.
 
-====Privilege System====
+===Privilege System===
 Privilege Levels : Syscalls limited by privilege level
 	Ring 0: Kernel-level syscalls
 	Ring 1: Admin-level syscalls
@@ -39,7 +39,7 @@ A program that has raised its ring may no longer move itself to a lower ring.
 
 Raw kernel services are loaded by the kernel
 
-====List of Standard Services====
+===List of Standard Services===
 List of Kernel services:
 	- Sibyl (syscall filter)
 
@@ -95,7 +95,7 @@ List of Ring 2 services:
 		- Emulation for other calls
 
 
-====Service Descriptions====
+===Service Descriptions===
 ==Elf Loader==
 This process simply reads an elf file and loads it into memory, ready to execute.
 
